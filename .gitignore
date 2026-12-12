@@ -1,0 +1,5 @@
+.DS_Store
+.test/
+.gstack/
+*.zip
+node_modules/

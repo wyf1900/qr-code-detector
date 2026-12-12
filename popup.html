@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <div class="title">
+      <span class="logo">⬛</span>
+      <span>页面二维码识别</span>
+    </div>
+    <button id="rescan" class="rescan" title="重新扫描">↻</button>
+  </header>
+
+  <div id="status" class="status">正在扫描当前页面…</div>
+  <ul id="results" class="results"></ul>
+
+  <footer>
+    <span id="count"></span>
+    <span class="hint">扫描：页面图片 · 画布 · 可见区域截图</span>
+  </footer>
+
+  <!-- 本地内置的 QR 解码库 (jsQR, MIT) -->
+  <script src="jsQR.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

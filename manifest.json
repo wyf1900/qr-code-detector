@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "QR Code Detector",
+  "version": "1.0.0",
+  "description": "识别当前页面上的所有二维码并显示其内容，链接可直接点击。",
+  "permissions": ["activeTab", "scripting", "tabs"],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "识别页面二维码",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
